@@ -7,3 +7,4 @@
 5. cable
 6. glacier
 7. fractal
+8. mica
