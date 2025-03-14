@@ -10,3 +10,4 @@
 8. mica
 9. coral
 10. tinder
+11. quartz
