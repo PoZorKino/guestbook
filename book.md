@@ -24,3 +24,4 @@
 22. argon
 23. falcon
 24. rune
+25. fossil
