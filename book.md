@@ -26,3 +26,4 @@
 24. rune
 25. fossil
 26. slate
+27. fathom
