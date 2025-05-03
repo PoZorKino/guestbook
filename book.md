@@ -29,3 +29,4 @@
 27. fathom
 28. mirage
 29. obsidian
+30. furnace
