@@ -31,3 +31,4 @@
 29. obsidian
 30. furnace
 31. venom
+32. vector
