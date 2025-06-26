@@ -46,3 +46,4 @@
 44. garnet
 45. blight
 46. jasper
+47. jackal
