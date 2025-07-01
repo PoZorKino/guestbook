@@ -31,7 +31,7 @@
 29. obsidian
 30. furnace
 31. venom
-32. vector
+32. zenith
 33. fern
 34. moth
 35. tandem
