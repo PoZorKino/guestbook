@@ -44,7 +44,7 @@
 42. octave
 43. orbit
 44. garnet
-45. blight
+45. ferric
 46. jasper
 47. jackal
 48. bramble
