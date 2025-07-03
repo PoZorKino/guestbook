@@ -23,7 +23,7 @@
 21. funnel
 22. argon
 23. falcon
-24. rune
+24. cipher
 25. fossil
 26. slate
 27. fathom
