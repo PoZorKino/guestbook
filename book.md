@@ -1,6 +1,6 @@
 # book
 
-1. spindle
+1. kestrel
 2. flint
 3. mantle
 4. vertex
