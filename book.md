@@ -28,7 +28,7 @@
 26. slate
 27. fathom
 28. mirage
-29. obsidian
+29. lumen
 30. furnace
 31. venom
 32. zenith
