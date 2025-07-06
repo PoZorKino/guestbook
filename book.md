@@ -25,7 +25,7 @@
 23. falcon
 24. cipher
 25. fossil
-26. slate
+26. amber
 27. fathom
 28. mirage
 29. lumen
