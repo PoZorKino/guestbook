@@ -40,7 +40,7 @@
 38. circuit
 39. pistol
 40. harbor
-41. whisker
+41. helix
 42. octave
 43. yarrow
 44. garnet
