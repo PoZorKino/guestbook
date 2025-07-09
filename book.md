@@ -2,7 +2,7 @@
 
 1. kestrel
 2. flint
-3. mantle
+3. meteor
 4. vertex
 5. cable
 6. glacier
