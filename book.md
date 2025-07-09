@@ -30,7 +30,7 @@
 28. mirage
 29. lumen
 30. furnace
-31. venom
+31. spire
 32. zenith
 33. fern
 34. moth
