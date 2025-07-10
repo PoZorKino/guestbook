@@ -6,7 +6,7 @@
 4. vertex
 5. cable
 6. glacier
-7. fractal
+7. binder
 8. mica
 9. coral
 10. tinder
