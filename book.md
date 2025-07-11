@@ -27,7 +27,7 @@
 25. fossil
 26. amber
 27. fathom
-28. mirage
+28. prism
 29. lumen
 30. furnace
 31. spire
