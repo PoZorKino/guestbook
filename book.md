@@ -35,7 +35,7 @@
 33. fern
 34. moth
 35. tandem
-36. wraith
+36. warden
 37. quill
 38. circuit
 39. pistol
