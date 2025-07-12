@@ -4,7 +4,7 @@
 2. flint
 3. meteor
 4. vertex
-5. cable
+5. talon
 6. glacier
 7. binder
 8. mica
