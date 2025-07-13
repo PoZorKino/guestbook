@@ -5,7 +5,7 @@
 3. meteor
 4. vertex
 5. talon
-6. glacier
+6. osprey
 7. binder
 8. mica
 9. coral
