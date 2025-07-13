@@ -12,7 +12,7 @@
 10. tinder
 11. quartz
 12. velvet
-13. nebula
+13. pillar
 14. needle
 15. sapphire
 16. anvil
