@@ -19,7 +19,7 @@
 17. engine
 18. kiln
 19. radar
-20. socket
+20. torch
 21. funnel
 22. argon
 23. falcon
