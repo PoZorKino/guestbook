@@ -13,7 +13,7 @@
 11. quartz
 12. velvet
 13. pillar
-14. needle
+14. thorn
 15. sapphire
 16. anvil
 17. engine
