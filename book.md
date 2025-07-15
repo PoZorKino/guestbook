@@ -26,7 +26,7 @@
 24. cipher
 25. fossil
 26. amber
-27. fathom
+27. walrus
 28. prism
 29. lumen
 30. furnace
