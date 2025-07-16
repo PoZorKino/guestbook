@@ -8,7 +8,7 @@
 6. osprey
 7. binder
 8. mica
-9. coral
+9. willow
 10. tinder
 11. quartz
 12. velvet
